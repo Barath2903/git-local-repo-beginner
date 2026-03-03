@@ -2,5 +2,5 @@
 
 This project demonstrates a complete beginner Git workflow with branching, commits, merge conflict resolution, and remote push commands.
 
-## developer1 update
-- Improved project version description function.
+## developer2 update
+- Rounded division output to 2 decimals and updated version text.
